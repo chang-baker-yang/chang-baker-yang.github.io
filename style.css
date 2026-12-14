@@ -31,6 +31,10 @@ a:hover { text-decoration: underline; }
 
 /* ---------- Header / nav ---------- */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
   border-bottom: 1px solid var(--rule);
 }
 .site-header .wrap {
